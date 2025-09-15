@@ -7,3 +7,4 @@
 - [Distributed Systems for Fun and Profit](https://book.mixu.net/distsys/)
 - [Designing Distributed Systems](https://azure.microsoft.com/en-us/resources/designing-distributed-systems/)
 - [Reliable Distributed Systems](https://www.amazon.com/Reliable-Distributed-Systems-Technology-Applications/dp/0387954011)
+- [Think Distributed Systems](https://www.manning.com/books/think-distributed-systems)
