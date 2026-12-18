@@ -16,3 +16,4 @@
 - [Aerospike](https://github.com/aerospike/aerospike-server)
 - [TiKV](https://github.com/tikv/tikv)
 - [Dgraph](https://github.com/dgraph-io/dgraph)
+- [DurableStore](https://github.com/nazeeh111/DurableStore) - Single-writer Rust byte key-value store with atomic batches and checksummed recovery.
