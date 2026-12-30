@@ -12,6 +12,7 @@
 - [Fallacies of distributed computing](https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing)
 - [Notes on Distributed Systems for young bloods](http://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/)
 - [Round Robin in Distributed Systems](https://engineering.grab.com/round-robin-in-distributed-systems)
+- [Scaling Depot: Solving a thundering herd problem](https://depot.dev/blog/planetscale-to-reduce-the-thundering-herd)
 - [Readings in Distributed Systems](http://christophermeiklejohn.com/distributed/systems/2013/07/12/readings-in-distributed-systems.html)
 - [Why distributed computing](https://www.artima.com/weblogs/viewpost.jsp?thread=4247)
 - [High Scalability](https://highscalability.com)
